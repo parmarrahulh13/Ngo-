@@ -816,159 +816,54 @@
   }
 
 }
-
-
 /* =========================================
-   MOBILE RESPONSIVENESS
+   MOBILE IMAGE RESPONSIVENESS
 ========================================= */
 
 @media (max-width: 600px) {
 
-  /* HERO */
-
+  /* HERO BACKGROUND IMAGE */
   .hero-section {
-    min-height: 650px;
+    min-height: 500px;
+    padding: 100px 20px 180px;
 
-    align-items: flex-start;
-
-    padding: 100px 20px 250px;
-
-    background-size: auto 100%;
-
-    background-position: 63% center;
-  }
-
-  .hero-content {
-    width: 100%;
-  }
-
-  .hero-content h1 {
-    font-size: 38px;
-
-    letter-spacing: -1px;
-  }
-
-  .hero-content p {
-    font-size: 14px;
-
-    max-width: 100%;
-  }
-
-  .hero-buttons {
-    flex-direction: column;
-
-    align-items: flex-start;
-  }
-
-  .hero-btn {
-    font-size: 13px;
+    background-size: contain;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-color: #f8f6ee;
   }
 
 
-  /* MISSION HIGHLIGHTS */
-
-  .mission-highlights {
-    grid-template-columns: repeat(2, 1fr);
-
-    margin-top: -20px;
-
-    padding: 10px;
-  }
-
-  .highlight {
-    border: none;
-
-    padding: 12px 5px;
-  }
-
-  .highlight h3 {
-    font-size: 13px;
-  }
-
-  .highlight p {
-    font-size: 12px;
-  }
-
-
-  /* COMMON SECTIONS */
-
-  .plastic-section,
-  .demonstration-section,
-  .media-section {
-    grid-template-columns: 1fr;
-
-    padding: 55px 22px;
-
-    gap: 30px;
-  }
-
-
-  /* PLASTIC DANGER */
-
-  .plastic-content h2 {
-    font-size: 35px;
-  }
-
-  .plastic-content > p {
-    font-size: 14px;
-  }
-
+  /* PLASTIC IMAGE */
   .plastic-image {
-    height: 270px;
+    height: 220px;
+  }
+
+  .plastic-image img {
+    object-fit: contain;
+    background: #f1f1e9;
   }
 
 
-  /* DEMONSTRATION */
-
-  .demo-content h2 {
-    font-size: 35px;
-  }
-
-  .demo-content > p {
-    font-size: 14px;
-  }
-
+  /* STEEL COW IMAGE */
   .demo-image {
-    height: 280px;
+    height: 220px;
   }
 
-  .demo-highlight {
-    padding: 15px;
+  .demo-image img {
+    object-fit: contain;
+    background: #f1f1e9;
   }
 
 
-  /* MEDIA */
-
-  .media-content h2 {
-    font-size: 35px;
-  }
-
-  .media-content > p {
-    font-size: 14px;
-  }
-
+  /* NEWS / MEDIA IMAGE */
   .media-image {
-    height: 260px;
+    height: 220px;
   }
 
-
-  /* SUPPORT */
-
-  .support-section {
-    padding: 65px 22px;
+  .media-image img {
+    object-fit: contain;
+    background: #f1f1e9;
   }
-
-  .support-section h2 {
-    font-size: 32px;
-  }
-
-  .support-section p {
-    font-size: 14px;
-  }
-
-  .support-buttons {
-    flex-direction: column;
-    align-items: center;
-}
 
 }
