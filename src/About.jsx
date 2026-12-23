@@ -8,6 +8,7 @@ function About() {
     <section className="about-section" id="about">
 
       <div className="about-container">
+        
 
         {/* FOUNDER IMAGE */}
         <div className="about-image">
