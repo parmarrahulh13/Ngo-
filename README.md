@@ -1,16 +1,42 @@
-# React + Vite
+# NGO Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive website developed for an NGO to showcase its mission, activities, social initiatives, awareness campaigns, and provide visitors with information about the organisation.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project is a client website designed to establish an online presence for an NGO. It allows visitors to learn about the organisation, explore its work, view its gallery, discover awareness initiatives, and contact the organisation.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Home Page:** Introduction to the NGO and its mission.
+- **About Us:** Information about the organisation and its work.
+- **Gallery:** Collection of images showcasing activities and initiatives.
+- **Awareness:** Information about social causes and awareness campaigns.
+- **Contact Us:** Contact information and enquiry form.
+- **Language Support:** Option to switch between supported languages.
+- **Responsive Design:** Compatible with desktop, tablet, and mobile devices.
 
-## Expanding the Oxlint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Font Awesome Icons
+
+## Contact Form
+
+The contact form currently provides the frontend interface only. Backend integration and automatic email notifications have not yet been implemented.
+
+## Project Status
+
+The NGO website frontend is under development. Additional functionality and backend integration may be added in future updates.
+
+## Deployment
+
+The website is deployed using platforms such as Vercel .
+
+## Note
+
+This website is developed specifically for an NGO client. Website content, branding, images, and other materials should be used according to the client's permissions and requirements.

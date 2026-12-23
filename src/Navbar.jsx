@@ -56,11 +56,11 @@ export default function Navbar() {
       {/* LOGO */}
       <a href="#home" className="navbar-logo">
 
-        <span className="logo-icon">🐄</span>
+        <span className="logo-icon"><i classname="fa-solid fa-cow"></i></span>
 
         <div className="logo-text">
-          <h2>Save Cows</h2>
-          <span>— Save Life —</span>
+          <h2>Navnirman </h2>
+          <span>— Seva Trust —</span>
         </div>
 
       </a>

@@ -1,5 +1,5 @@
 import "./Donate.css";
-import qrCode from "./assets/Gallery/donation-qr.jpeg";
+import qrCode from "./assets/Gallery/donation-qr.png";
 import { useLanguage } from "./LanguageContext";
 
 function Donate() {
