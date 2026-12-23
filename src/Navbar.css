@@ -1,0 +1,227 @@
+/* NAVBAR */
+
+.navbar {
+  width: 92.12%;
+  min-height: 85px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 12px 4%;
+
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+  font-size: 40px;
+
+  background: transparent;
+  backdrop-filter: blur(8px);
+
+  border-bottom: 1px solid rgba(7, 59, 37, 0.12);
+}
+
+/* LOGO */
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  text-decoration: none;
+  color: #073b25;
+}
+
+.logo-icon {
+  font-size: 42px;
+}
+
+.logo-text h2 {
+  font-size: 25px;
+  font-weight: 900;
+  margin: 0;
+}
+
+.logo-text span {
+  display: block;
+  font-size: 14px;
+  font-weight: 800;
+  text-align: center;
+}
+
+
+/* NAVIGATION */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #073b25;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  padding: 11px 13px;
+  border-radius: 30px;
+
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background: #07552d;
+  color: white;
+}
+
+
+/* RIGHT SIDE */
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+
+/* LANGUAGE */
+
+.language-select {
+  padding: 9px 12px;
+
+  border: 1px solid #07552d;
+  border-radius: 25px;
+
+  background: rgba(255, 255, 255, 0.7);
+
+  color: #073b25;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+/* DONATE BUTTON */
+
+.donate-btn {
+  background: #f36b13;
+  color: white;
+
+  text-decoration: none;
+
+  padding: 12px 20px;
+  border-radius: 30px;
+
+  font-size: 14px;
+  font-weight: 900;
+
+  transition: 0.3s;
+}
+
+.donate-btn:hover {
+  background: #d95708;
+  transform: translateY(-2px);
+}
+
+
+/* MOBILE MENU BUTTON */
+
+.menu-toggle {
+  display: none;
+
+  border: none;
+  background: #07552d;
+  color: white;
+
+  padding: 9px 13px;
+  border-radius: 8px;
+
+  font-size: 22px;
+  cursor: pointer;
+}
+
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+    padding: 9px;
+  }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+  .navbar {
+    min-height: 70px;
+    padding: 10px 15px;
+    flex-wrap: nowrap;
+  }
+
+  .logo-icon {
+    font-size: 32px;
+  }
+
+  .logo-text h2 {
+    font-size: 19px;
+  }
+
+  .logo-text span {
+    font-size: 11px;
+  }
+
+  /* COMPLETELY HIDE NAVIGATION LINKS */
+
+  .nav-links {
+    display: none !important;
+  }
+
+  /* HIDE MENU BUTTON */
+
+  .menu-toggle {
+    display: none;
+  }
+
+  /* RIGHT SIDE */
+
+  .nav-right {
+    gap: 6px;
+  }
+
+  .language-select {
+    padding: 7px;
+    font-size: 11px;
+    max-width: 85px;
+  }
+
+  .donate-btn {
+    padding: 9px 11px;
+    font-size: 12px;
+  }
+
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}

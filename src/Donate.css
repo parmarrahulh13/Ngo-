@@ -1,0 +1,220 @@
+
+.donate-page {
+  background: #f8f6ee;
+  color: #26372b;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* HERO */
+
+.donate-hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: #edf1e8;
+}
+
+.donate-hero > span,
+.donate-label,
+.qr-tag,
+.donate-impact > span {
+  color: #e77c32;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.donate-hero h1 {
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.donate-hero h1 span {
+  color: #527a4f;
+}
+
+.donate-hero p {
+  max-width: 600px;
+  margin: auto;
+  color: #727c70;
+  line-height: 1.8;
+}
+
+/* MAIN SECTION */
+
+.donate-main {
+  padding: 90px 5%;
+}
+
+.donate-content {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+/* LEFT CONTENT */
+
+.donate-info h2 {
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.donate-info > p {
+  color: #778074;
+  line-height: 1.9;
+  max-width: 480px;
+}
+
+.donate-benefits {
+  margin-top: 35px;
+}
+
+.donate-benefits div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.donate-benefits span {
+  font-size: 25px;
+}
+
+.donate-benefits p {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* QR CARD */
+
+.donate-qr-card {
+  background: white;
+  border-radius: 18px;
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.06);
+}
+
+.donate-qr-card h2 {
+  font-size: 27px;
+  margin: 15px 0;
+}
+
+.donate-qr-card > p {
+  color: #81887e;
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 350px;
+  margin: 0 auto 25px;
+}
+
+.qr-image-box {
+  width: 240px;
+  height: 240px;
+  margin: 25px auto;
+  padding: 12px;
+  border: 1px solid #e4e9df;
+  border-radius: 12px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qr-image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.donate-qr-card h3 {
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.qr-apps {
+  font-size: 13px !important;
+  margin-bottom: 20px !important;
+}
+
+.qr-security {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #edf5eb;
+  color: #426b48;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.donate-qr-card .qr-thankyou {
+  margin: 22px auto 0;
+  color: #426b48;
+  font-weight: 600;
+}
+
+/* IMPACT SECTION */
+
+.donate-impact {
+  text-align: center;
+  padding: 80px 20px;
+  background: #edf1e8;
+}
+
+.donate-impact h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  margin: 20px 0;
+}
+
+.donate-impact p {
+  max-width: 650px;
+  margin: auto;
+  color: #778074;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .donate-content {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .donate-info {
+    text-align: center;
+  }
+
+  .donate-info > p {
+    margin: auto;
+  }
+
+  .donate-benefits {
+    display: inline-block;
+    text-align: left;
+  }
+}
+
+@media (max-width: 500px) {
+  .donate-hero {
+    padding: 75px 20px;
+  }
+
+  .donate-main {
+    padding: 60px 18px;
+  }
+
+  .donate-qr-card {
+    padding: 30px 15px;
+  }
+
+  .qr-image-box {
+    width: 210px;
+    height: 210px;
+  }
+}
